@@ -1,4 +1,4 @@
-// Vencord cad4c15
+// Vencord 598d86e
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
